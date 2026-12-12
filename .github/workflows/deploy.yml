@@ -196,7 +196,7 @@ jobs:
           steps.match-releases.outputs.release_id == '' ||
           github.event_name == 'pull_request'
         name: Setup balena CLI
-        uses: balena-io-examples/setup-balena-action@2ea946a75e3075db91ff94101ededb6a7099832d # v0.1.45
+        uses: balena-io-examples/setup-balena-action@c50ce920232c09ed84f896fc6766a89b4f007ff5 # v0.1.46
         env:
           # renovate: datasource=github-releases depName=balena-io/balena-cli
           BALENA_CLI_VERSION: v26.3.0

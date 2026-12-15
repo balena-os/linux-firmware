@@ -199,7 +199,7 @@ jobs:
         uses: balena-io-examples/setup-balena-action@c50ce920232c09ed84f896fc6766a89b4f007ff5 # v0.1.46
         env:
           # renovate: datasource=github-releases depName=balena-io/balena-cli
-          BALENA_CLI_VERSION: v26.3.1
+          BALENA_CLI_VERSION: v26.3.3
         with:
           cli-version: ${{ env.BALENA_CLI_VERSION }}
           balena-token: ${{ secrets.BALENA_API_KEY }}

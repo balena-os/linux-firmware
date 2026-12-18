@@ -1,4 +1,4 @@
-FROM alpine:3.22 AS builder
+FROM alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f AS builder
 
 WORKDIR /src
 
@@ -16,7 +16,7 @@ COPY ./linux-firmware /src
 # some drivers may not be able to load it otherwise.
 RUN make -C /src DESTDIR=/out install && ( make dedup || true )
 
-FROM alpine:3.22
+FROM alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
 
 # hadolint ignore=DL3018
 RUN apk add --no-cache rsync

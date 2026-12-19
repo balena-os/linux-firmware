@@ -9,7 +9,7 @@ on:
 jobs:
   flowzone:
     name: Flowzone
-    uses: product-os/flowzone/.github/workflows/flowzone.yml@93cb3e5152abed83de5bd2f7e60768e8090ecf16 # master
+    uses: product-os/flowzone/.github/workflows/flowzone.yml@50ab1934ef375b0ccb4a293ff19eb80db1aceeb8 # master
     secrets: inherit
     with:
       # Disable versioning as we don't want to version the firmware or our packaging workflows.
